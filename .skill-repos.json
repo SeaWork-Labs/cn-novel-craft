@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "中文长篇小说创作与质量管控一体方法论（合并版 v2.0）。融合 SeaWork open-novel-writing 的模块化工程流程 + novel-16d-review 的16维审核框架 + 本地长篇小说批量自动化（long-form novel batch automation）的量化门禁/去AI感/叙事结构/声线卡/钩子工程。覆盖 设定→大纲→章节spec→正文生成→量化门禁→16维审核→批量推进→插章重编号 的完整闭环。"
+}
